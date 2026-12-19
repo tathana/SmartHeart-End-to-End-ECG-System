@@ -1,30 +1,14 @@
 # SmartHeart Care – End-to-End AI Health Monitoring System
 
+> 🗂️ **This repo is an early system-overview snapshot and is no longer maintained.**
+> The full, actively-developed implementation (mobile app, FastAPI + Hybrid AI backend,
+> doctor/caregiver dashboard, and a complete README with results) lives here:
+> 👉 **https://github.com/tathana/smartheart-care-project**
+>
+> This page is kept around only for its architecture diagram below.
+
 SmartHeart Care is a **prototype preventive healthcare system** for continuous ECG
 monitoring and AI-based heart condition classification.
-
-This repository serves as the **system-level overview and architecture** of the
-SmartHeart project.  
-Implementation details are maintained in separate repositories.
-
----
-
-## 🔗 Project Repositories
-
-### 🧠 Core Capstone System
-- **SmartHeart_Care**  
-  Main capstone implementation including system logic, backend design, and integration plan  
-  👉 https://github.com/tathana/SmartHeart-Care-App
-
-### 📊 Baseline & Model Experiments
-- **smartheart-ecg-analysis-test**  
-  Baseline ECG model training, experiments, and evaluation  
-  👉 https://github.com/tathana/smartheart-ecg-analysis-test
-
-### 🎓 Course Demo / Prototype
-- **ecg-streamlit-app**  
-  Streamlit application for ECG classification (CNN image-based, course project)  
-  👉 https://github.com/tathana/ecg-streamlit-app
 
 ---
 
@@ -56,11 +40,9 @@ The SmartHeart system is designed using a **layered architecture**:
 
 ## 🎯 Purpose of This Repository
 
-- Provide a **single entry point** to understand the SmartHeart system  
-- Present system architecture and design for reviewers and advisors  
-- Link all related implementation repositories in a clear structure  
-
-> This repository does not contain full implementation code.
+This was an early system-overview snapshot, kept here only for the architecture diagram
+above. For everything else — source code, setup instructions, AI model results, and
+backend/dashboard docs — see **[smartheart-care-project](https://github.com/tathana/smartheart-care-project)**.
 
 ---
 
